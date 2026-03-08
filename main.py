@@ -1,8 +1,6 @@
 from model import Model, generate_pairs
 from data_preprocessing import build_noise_distribution, build_vocab, subsample, tokenize
-import re
 import time
-import collections
 import numpy as np
 
 

@@ -6,7 +6,7 @@ def tokenize(text):
     return re.findall(r"[a-z]++", text.lower())
 
 def build_vocab(tokens, min_count):
-    freq = collections.Counter(tokens)
+    freq = collections.Counter(tokens) 
     vocab = {w: i for i, (w, c) in enumerate(freq.most_common()) if c >= min_count}
     id2word = {i: w for w, i in vocab.items()}
     return vocab, id2word, freq
